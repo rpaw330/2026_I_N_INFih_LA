@@ -1,0 +1,29 @@
+version: 2.1
+
+jobs:
+  build:
+    docker:
+      - image: cimg/python:3.12
+    steps:
+      - checkout
+      - run:
+          name: Install dependencies
+          command: |
+            python -m venv .venv
+            . .venv/bin/activate
+            make deps
+      - run:
+          name: Run linter
+          command: |
+            . .venv/bin/activate
+            make lint
+      - run:
+          name: Run tests
+          command: |
+            . .venv/bin/activate
+            make test
+
+workflows:
+  main:
+    jobs:
+      - build
