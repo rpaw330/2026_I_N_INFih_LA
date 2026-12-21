@@ -35,7 +35,7 @@ class TestFormater(unittest.TestCase):
     def test_format_to_json(self):
         self.assertEqual(
             format_to_json("Hello World!", "Radoslaw"),
-            '{"imie": "Radoslaw", "mgs": "Hello World!"}',
+            '{"imie": "Radoslaw", "msg": "Hello World!"}',
         )
 
     def test_format_to_xml(self):
@@ -50,7 +50,7 @@ class TestFormater(unittest.TestCase):
         self.assertEqual(get_formatted("MSG", "NAME", PLAIN_LO), "name msg")
         self.assertEqual(
             get_formatted("msg", "name", JSON),
-            '{"imie": "name", "mgs": "msg"}',
+            '{"imie": "name", "msg": "msg"}',
         )
         self.assertEqual(
             get_formatted("msg", "name", XML),

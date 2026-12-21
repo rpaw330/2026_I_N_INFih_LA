@@ -26,7 +26,7 @@ def get_formatted(msg, imie, format):
 
 
 def format_to_json(msg, imie):
-    return json.dumps({"imie": imie, "mgs": msg})
+    return json.dumps({"imie": imie, "msg": msg})
 
 
 def format_to_xml(msg, imie):
