@@ -41,7 +41,7 @@ class TestFormater(unittest.TestCase):
     def test_format_to_xml(self):
         self.assertEqual(
             format_to_xml("Hello World!", "Radoslaw"),
-            "<greetings><name>Radoslaw</name><msg>Hello World!</msg></greetings>",
+            "<greetings><name>Radoslaw</name><msg>Hello World!</msg></greetings>",  # noqa
         )
 
     def test_get_formatted(self):
